@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dark GK Quiz — 10 Questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>General Knowledge Quiz</h1>
+      <p class="subtitle">10 MCQ — Dark Theme</p>
+    </header>
+
+    <section id="quiz-box" class="card">
+      <div id="question-area">
+        <div id="progress">Question <span id="current">1</span> / <span id="total">10</span></div>
+        <h2 id="question">Loading...</h2>
+      </div>
+
+      <ul id="options" class="options"></ul>
+
+      <div class="controls">
+        <button id="next-btn" class="btn" disabled>Next</button>
+        <button id="restart-btn" class="btn ghost" hidden>Restart</button>
+      </div>
+
+      <div id="result" class="result" hidden>
+        <h2>Your Score: <span id="score">0</span> / <span id="score-total">10</span></h2>
+        <p id="performance"></p>
+        <button id="share-btn" class="btn">Copy result</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Made with ❤️ — Ready for GitHub Pages</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
